@@ -1,0 +1,32 @@
+title: "Emma’s Journal 🌸"
+email: "emma.blog@email.com"
+description: >-
+  Diario digitale di Emma — dove condivido pensieri, musica, arte e vita quotidiana 💕
+baseurl: "" # lascia vuoto per il server locale
+url: "http://localhost:4000"
+
+# Tema grafico
+theme: minima
+
+# Impostazioni autore
+author:
+  name: "Emma"
+  bio: "Racconto i miei pensieri, sogni e passioni 🎨"
+  location: "Italia"
+  email: "emma.blog@email.com"
+
+# Social link (facoltativi)
+social_links:
+  - name: Instagram
+    url: "https://instagram.com"
+  - name: Spotify
+    url: "https://spotify.com"
+  - name: Email
+    url: "mailto:emma.blog@email.com"
+
+# Markdown settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+include:
+  - assets/css
