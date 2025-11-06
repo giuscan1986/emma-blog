@@ -3,8 +3,13 @@ layout: default
 title: Benvenuti
 ---
 
-# 🌸 Benvenuti su Emma’s Journal
+# 🌸 Benvenuti su *Emma’s Journal*
 
-Ciao! Sono **Emma** — questo è il mio spazio dove condivido pensieri, ispirazioni e piccoli momenti di vita 💕
+Ciao, sono **Emma** 💕  
+Questo è il mio diario digitale dove condivido:
+- pensieri e ispirazioni 🌷  
+- musica, arte e creatività 🎨  
+- piccoli momenti di vita quotidiana ✨  
 
-[Scopri di più su di me →](chi-sono.html)
+👉 [Chi sono](chi-sono.html)  
+👉 [Contatti](contatti.html)
