@@ -1,27 +1,7 @@
-title: "Emma’s Journal 🌸"
-email: "emma.blog@email.com"
-description: >-
-  Diario digitale di Emma — dove condivido pensieri, arte, musica e piccoli momenti di vita 💕
-baseurl: "/emma-blog" # Nome del repository su GitHub
-url: "https://giuscan1986.github.io" # Sostituisci con il tuo nome utente GitHub
-
+title: "Emma’s Blog"
+description: "Pensieri e ispirazioni di Emma 💕"
+baseurl: ""
+url: "https://giuscan1986.github.io"
 theme: minima
-
-author:
-  name: "Emma"
-  bio: "Racconto pensieri, sogni e ispirazioni 🌷"
-  location: "Italia"
-
-social_links:
-  - name: Instagram
-    url: "https://instagram.com"
-  - name: Spotify
-    url: "https://spotify.com"
-
-markdown: kramdown
 plugins:
   - jekyll-feed
-
-include:
-  - assets/css
-
